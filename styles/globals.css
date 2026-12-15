@@ -1,5 +1,6 @@
 /* Глобальные стили для проекта, их можно дополнять и менять по желанию */
 
+
 *,
 *::before,
 *::after {
@@ -19,6 +20,7 @@ h4,
 h5,
 h6,
 p {
+  font-family: var(--font-family), monospace;
   margin: 0;
 }
 
