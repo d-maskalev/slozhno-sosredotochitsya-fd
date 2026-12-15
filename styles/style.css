@@ -166,15 +166,12 @@ h3 {
   line-height: var(--line-height);
   font-weight: var(--font-weight-bold);
   color: var(--accent-color);
+  margin-block-end: 20px;
 }
 
 section[class^="section-block"] .block_title {
   font-weight: var(--font-weight-bold);
-}
-
-.section-block_header,
-.section-block_title {
-  margin-block-end: 20px;
+  margin-block-end: 10px;
 }
 
 .section-block_text > p:not(:last-child) {
@@ -182,10 +179,6 @@ section[class^="section-block"] .block_title {
 }
 
 .section-block_text .description {
-  margin-block-end: 10px;
-}
-
-.block_title {
   margin-block-end: 10px;
 }
 
@@ -225,7 +218,7 @@ section[class^="section-block"] .paragraph {
   outline-offset: 1px;
 }
 
-.section-block_gallery .block_title {
+.content .section-block_gallery .block_title {
   margin-block-end: 20px;
 }
 
