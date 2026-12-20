@@ -1,13 +1,11 @@
-:root.theme-dark {
-  --background-color: #00022E;
+:root.theme-dark,
+.page.theme-dark {
+  --background-color: #000028;
   --background-image: url('../images/cover-image-dark.png');
   --text-color: #000028;
   --accent-color: #FF0070;
+  --decor-color: #FF0070;
   --section-text-color: #F1B2CE;
   --h1-color: #DB00FF;
-}
-
-.decor-element {
-  display: inline-flex;
-  color: var(--accent-color);
+  --decor-element-show: inline-flex;
 }

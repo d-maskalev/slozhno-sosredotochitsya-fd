@@ -4,7 +4,8 @@
   переключая тему
 */
 
-:root.theme-light {
+:root.theme-light,
+.page.theme-light {
   /* сохраните этот селектор в приведённом виде.
     Так стили написанные ниже будут иметь больший вес,
     чем стили в медиазапросе предпочтений пользователя
@@ -12,13 +13,11 @@
   --background-image: url('../images/cover-image-light.png');
   --background-color: #FFF1F7;
   --accent-color: #FF8DCB;
+  --decor-color: #353430;
   --text-color: #353430;
   --section-text-color: #353430;
   --h1-color: #FFC2E6;
-}
-
-:root.theme-light .decor-element {
-  display: none;
+  --decor-element-show: none;
 }
 
 @media (prefers-color-scheme: light) {
@@ -26,38 +25,11 @@
     --background-image: url('../images/cover-image-light.png');
     --background-color: #FFF1F7;
     --accent-color: #FF8DCB;
+    --decor-color: #353430;
     --text-color: #353430;
     --section-text-color: #353430;
     --h1-color: #FFC2E6;
+    --decor-element-show: none;
   }
+}
  
-  :root:not(.theme-dark) .decor-element {
-    display: none;
-  }
-
-  :root:not(.theme-dark) .decorated-zone::before,
-  :root:not(.theme-dark) .decorated-zone::after {
-    --accent-color: #000;
-  }
-
-  :root:not(.theme-dark) .header__theme-menu-button {
-    --accent-color: #353430;
-  }
-
-  :root:not(.theme-dark) h2 {
-    --accent-color: #353430;
-  }
-}
-
-:root.theme-light .decorated-zone::before,
-:root.theme-light .decorated-zone::after {
-  --accent-color: #000;
-}
-
-:root.theme-light .header__theme-menu-button {
-  --accent-color: #353430;
-}
-
-:root.theme-light h2 {
-  --accent-color: #353430;
-}
