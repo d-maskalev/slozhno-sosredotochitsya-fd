@@ -1,9 +1,3 @@
-:root {
-  --background-image: url('../images/cover-image-dark.png');
-  --background-color: #000028;
-  --accent-color: #FF0070;
-  --h1-color: #DB00FF;
-}
 
 .page {
   font-size: var(--font-size);
@@ -33,12 +27,9 @@
   padding-inline: clamp(10px, 0.458px + 2.5445vw, 20px);
 }
 
-.header,
 .footer {
   display: grid;
   align-content: center;
-  height: 100vh;
-  min-height: 668px;
 }
 
 .header .title-decor {
@@ -281,9 +272,7 @@
 }
 
 .footer .title-decor {
-  --text-shadow-h1-Xoffset: 2px;
-  --text-shadow-h1-Yoffset: 2px;
-  text-shadow: var(--text-shadow-h1-Xoffset) var(--text-shadow-h1-Yoffset) var(--accent-color);
+  text-shadow: var(--text-shadow-Xoffset) var(--text-shadow-Yoffset) var(--accent-color);
 }
 
 @media (min-width: 376px) {
@@ -334,10 +323,6 @@
 
 /* от 1024px */
 @media (min-width: 1024px) {
-  /* .footer {
-    margin-block-start: 60px;
-  } */
-
   .header,
   .footer {
     min-height: 768px;
@@ -362,7 +347,7 @@
 }
 
 @media (min-width: 1025px) {
-    .description {
-        width: 50%;
-    }
+  .description {
+    width: 50%;
+  }
 }
